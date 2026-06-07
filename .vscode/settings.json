@@ -1,5 +1,7 @@
 {
-    "cSpell.words": [
-        "loginsignup"
-    ]
+  "cSpell.words": ["loginsignup"],
+  "editor.formatOnPaste": true,
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnType": true
 }

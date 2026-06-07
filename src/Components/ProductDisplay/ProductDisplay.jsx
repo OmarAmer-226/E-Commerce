@@ -7,7 +7,10 @@ import { ShopContext } from '../../Context/ShopContext'
 
 const ProductDisplay = (props) => {
     const {product} = props;
-    const {addToCart} = useContext(ShopContext);
+    // const {addToCart} = useContext(ShopContext);
+    const context = useContext(ShopContext);
+    if (!context) throw new Error("ShopContext missing");
+    const { addToCart } = context;
 return (
     <div className='productdisplay'>
         <div className="productdisplay-left">

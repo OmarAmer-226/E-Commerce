@@ -2,6 +2,8 @@ import React from 'react'
 import './NewCollection.css'
 import new_collectinos from '../Assets/new_collections'
 import Item from '../Item/Item'
+
+
 const NewCollection = () => {
 return (
     <div className='new-collections'> 
